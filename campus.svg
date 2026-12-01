@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" fill="none">
+ <circle cx="250" cy="30" r="20" fill="#edb865"/>
+ <path d="M0 80Q45 16 87 58T178 47Q220 9 274 48T370 20V100H0" fill="#438574"/>
+ <g stroke="#cae3cb" stroke-width="1.6" fill="#397667">
+ <path d="M68 80V46h24v34m-20-28h16m-16 7h16m-16 7h16M103 80V32h23v48m-18-43v37m6-37v37m6-37v37"/>
+ <path d="M142 81V50h45v31m-40-26h35m-35 7h35m-35 7h35M197 81V21h30v60m-25-54h20m-20 7h20m-20 7h20m-20 7h20m-20 7h20m-20 7h20"/>
+ <path d="M240 81V49h34v32m-28-26v19m7-19v19m7-19v19m7-19v19"/>
+ </g><path d="M0 88Q102 73 200 84T360 80" stroke="#e4d9a3" stroke-width="12"/>
+ <path d="M0 88Q102 73 200 84T360 80" stroke="#467467" stroke-width="1.5" stroke-dasharray="8 7"/>
+ <g fill="#abd6a6" stroke="#275b50" stroke-width="2"><circle cx="54" cy="65" r="10"/><circle cx="132" cy="69" r="8"/><circle cx="290" cy="65" r="12"/><circle cx="312" cy="68" r="9"/></g>
+ <path d="M54 65v15m78-11v10m158-12v15m22-16v16" stroke="#c6e2b5" stroke-width="2"/>
+</svg>
